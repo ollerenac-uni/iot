@@ -23,7 +23,7 @@ th { color: var(--muted); font-weight: 400; }
   <p class="sub">Piezas, conexiones y campos de ThingSpeak de cada prototipo. Los campos van en este orden: así se califica.</p>
   <nav class="tabs"><a href="index.html">Enlaces</a><a href="prompts.html">Prompts</a><a href="prototipos.html" aria-current="page">Prototipos</a><a href="slides/" target="_blank" rel="noopener">Slides</a></nav>
   <section class="tarjeta" id="p1" style="--c:var(--b3)">
-    <h2><i style="background:var(--b3)"></i>Prototipo 1 · Estación ambiental</h2>
+    <h2><i style="background:var(--b3)"></i>Prototipo 1 · Laboratorio 4 · Estación ambiental</h2>
     <p><b>Problema:</b> ¿Cómo cambian el calor, la humedad y la luz del aula durante el día?</p>
     <img src="img/p1.png" alt="Diagrama de Wokwi del Prototipo 1 · Estación ambiental" loading="lazy">
     <table><tr><th>Pieza</th><th>Conexión</th><th>Señal</th></tr><tr><td>DHT22</td><td>VCC → 3V3 · GND → GND.1 · SDA → D15</td><td>digital</td></tr><tr><td>BMP180</td><td>VCC → 3V3 · GND → GND.1 · SDA → D21 · SCL → D22</td><td>I2C</td></tr><tr><td>Fotorresistencia (LDR)</td><td>VCC → 3V3 · GND → GND.1 · AO → D34</td><td>analógica</td></tr></table>
@@ -35,7 +35,7 @@ th { color: var(--muted); font-weight: 400; }
     </div>
   </section>
   <section class="tarjeta" id="p2" style="--c:var(--b3)">
-    <h2><i style="background:var(--b3)"></i>Prototipo 2 · Control de temperatura</h2>
+    <h2><i style="background:var(--b3)"></i>Prototipo 2 · Laboratorio 5 · Control de temperatura</h2>
     <p><b>Problema:</b> Ventilar el aula o el invernadero escolar cuando hace calor.</p>
     <img src="img/p2.png" alt="Diagrama de Wokwi del Prototipo 2 · Control de temperatura" loading="lazy">
     <table><tr><th>Pieza</th><th>Conexión</th><th>Señal</th></tr><tr><td>DHT22</td><td>VCC → 3V3 · GND → GND.1 · SDA → D15</td><td>digital</td></tr><tr><td>Módulo relé</td><td>VCC → VIN · GND → GND.2 · IN → D26</td><td>digital</td></tr><tr><td>Carga del relé</td><td>COM → 3V3 · NO → resistencia 220 Ω → LED “Ventilador” (A); C → GND.1</td><td>lado de carga</td></tr></table>
@@ -47,7 +47,7 @@ th { color: var(--muted); font-weight: 400; }
     </div>
   </section>
   <section class="tarjeta" id="p3" style="--c:var(--b4)">
-    <h2><i style="background:var(--b4)"></i>Prototipo 3 · Iluminación inteligente</h2>
+    <h2><i style="background:var(--b4)"></i>Prototipo 3 · Laboratorio 6 · Iluminación inteligente</h2>
     <p><b>Problema:</b> Luz del pasillo que se prende solo de noche y si pasa alguien.</p>
     <img src="img/p3.png" alt="Diagrama de Wokwi del Prototipo 3 · Iluminación inteligente" loading="lazy">
     <table><tr><th>Pieza</th><th>Conexión</th><th>Señal</th></tr><tr><td>Fotorresistencia (LDR)</td><td>VCC → 3V3 · GND → GND.1 · AO → D34</td><td>analógica</td></tr><tr><td>PIR</td><td>VCC → 3V3 · GND → GND.1 · OUT → D27</td><td>digital</td></tr><tr><td>LED</td><td>D4 → resistencia 220 Ω → A; C → GND.1</td><td>digital</td></tr></table>
@@ -59,7 +59,7 @@ th { color: var(--muted); font-weight: 400; }
     </div>
   </section>
   <section class="tarjeta" id="p4" style="--c:var(--b4)">
-    <h2><i style="background:var(--b4)"></i>Prototipo 4 · Sistema de alerta</h2>
+    <h2><i style="background:var(--b4)"></i>Prototipo 4 · Laboratorio 7 · Sistema de alerta</h2>
     <p><b>Problema:</b> El tanque de agua del colegio se queda vacío sin aviso (opciones: gas en el laboratorio, ingreso fuera de horario).</p>
     <img src="img/p4.png" alt="Diagrama de Wokwi del Prototipo 4 · Sistema de alerta" loading="lazy">
     <table><tr><th>Pieza</th><th>Conexión</th><th>Señal</th></tr><tr><td>Ultrasónico HC-SR04</td><td>VCC → VIN · GND → GND.2 · TRIG → D5 · ECHO → D18</td><td>digital</td></tr><tr><td>Zumbador</td><td>2 (+) → D25 · 1 (−) → GND.2</td><td>digital</td></tr><tr><td>LED rojo</td><td>D4 → resistencia 220 Ω → A; C → GND.1</td><td>digital</td></tr></table>
